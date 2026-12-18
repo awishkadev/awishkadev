@@ -24,7 +24,7 @@
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=awishkadev&theme=dark" />
     </td>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=awishkadev&layout=compact&theme=dark" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=awishkadev&theme=dark&langs_count=10" />
     </td>
   </tr>
 </table>
@@ -34,7 +34,7 @@
 <h2 align="center">Connect with me:</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/awishkadevindi/" target="_blank">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="50" />
   </a>
   <a href="https://github.com/awishkadev" target="_blank">
